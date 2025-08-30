@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Modern Light</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        function toggleMenu() {
+            document.getElementById("mobileMenu").classList.toggle("hidden");
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <h1 class="text-2xl font-bold text-emerald-600">EcoMart</h1>
+
+
+            <nav class="hidden md:flex space-x-8 font-medium text-gray-600">
+                <a href="#" class="hover:text-emerald-600 transition">Home</a>
+                <a href="#" class="hover:text-emerald-600 transition">Shop</a>
+                <a href="#" class="hover:text-emerald-600 transition">About</a>
+                <a href="#" class="hover:text-emerald-600 transition">Contact</a>
+            </nav>
+
+
+            <div class="md:hidden">
+                <button onclick="toggleMenu()" class="text-gray-600 focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+
+
+            <button
+                class="hidden md:block px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white rounded-lg font-semibold">Cart</button>
+        </div>
+
+
+        <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md">
+            <nav class="flex flex-col space-y-4 p-4 font-medium text-gray-600">
+                <a href="#" class="hover:text-emerald-600 transition">Home</a>
+                <a href="#" class="hover:text-emerald-600 transition">Shop</a>
+                <a href="#" class="hover:text-emerald-600 transition">About</a>
+                <a href="#" class="hover:text-emerald-600 transition">Contact</a>
+                <button
+                    class="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white rounded-lg font-semibold">Cart</button>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="bg-gradient-to-r from-emerald-100 via-white to-emerald-50 py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-6">Fresh Arrivals for <span
+                        class="text-emerald-600">2025</span></h2>
+                <p class="text-gray-600 mb-6">Explore our curated collection of stylish fashion, tech, and lifestyle
+                    products made just for you.</p>
+                <a href="#"
+                    class="px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white rounded-lg font-semibold">Shop
+                    Now</a>
+            </div>
+
+            <div class="flex justify-center">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f"
+                    class="rounded-xl shadow-lg w-full max-w-sm md:max-w-md" alt="Hero Product">
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-16 max-w-7xl mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-12">Featured Products</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+            <div class="bg-white rounded-2xl shadow hover:shadow-xl transition p-6">
+                <img src="head.webp" class="rounded-lg mb-4 w-full" alt="Product">
+                <h4 class="text-lg font-semibold">Smart Headphones</h4>
+                <p class="text-gray-500 mb-4">$120</p>
+                <button class="w-full bg-emerald-500 hover:bg-emerald-600 text-white py-2 rounded-lg font-semibold">Add
+                    to Cart</button>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow hover:shadow-xl transition p-6">
+                <img src="shose.jpg" class="rounded-lg mb-4 w-full" alt="Product">
+                <h4 class="text-lg font-semibold">Casual Sneakers</h4>
+                <p class="text-gray-500 mb-4">$80</p>
+                <button class="w-full bg-emerald-500 hover:bg-emerald-600 text-white py-2 rounded-lg font-semibold">Add
+                    to Cart</button>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow hover:shadow-xl transition p-6">
+                <img src="watch.jpg" class="rounded-lg mb-4 w-full" alt="Product">
+                <h4 class="text-lg font-semibold">Smart Watch Pro</h4>
+                <p class="text-gray-500 mb-4">$250</p>
+                <button class="w-full bg-emerald-500 hover:bg-emerald-600 text-white py-2 rounded-lg font-semibold">Add
+                    to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer class="bg-white border-t border-gray-200 py-8">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-500 text-center md:text-left">&copy; 2025 EcoMart. All Rights Reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0 text-gray-600">
+                <a href="#" class="hover:text-emerald-600">Privacy</a>
+                <a href="#" class="hover:text-emerald-600">Terms</a>
+                <a href="#" class="hover:text-emerald-600">Support</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
